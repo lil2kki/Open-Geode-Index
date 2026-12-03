@@ -10,7 +10,7 @@ Welcome to the ALTERNATIVE catalog of mods for Geode, here you can find forbidde
 #### To check updates for our mods you installed, leave `Alt. Index` enabled and restart game.
 
 # How to install
-- Download latest version of mod: https://github.com/lil2kki/Open-Geode-Index/releases/latest/download/lil2kki.open-geode-index.geode
+- Download mod: https://github.com/lil2kki/Open-Geode-Index/releases/latest
 - Open Geode Loader Settings
 - Click the "Install From File" button
 - Select downloaded file and confirm
